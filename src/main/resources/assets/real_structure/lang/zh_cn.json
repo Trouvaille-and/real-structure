@@ -1,0 +1,8 @@
+{
+  "block.real_structure.wood_support": "木支柱",
+  "block.real_structure.stone_support": "石支柱",
+  "block.real_structure.iron_support": "铁支柱",
+  "block.real_structure.support_beam": "水平支撑梁",
+  "item.real_structure.inspection_hammer": "结构检查锤",
+  "real_structure.inspect": "载荷 %1$s t / 承重 %2$s t · 安全系数 %3$s · 裂纹 %4$s"
+}

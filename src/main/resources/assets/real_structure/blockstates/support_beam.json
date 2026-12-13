@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "real_structure:block/support_beam"
+    }
+  }
+}

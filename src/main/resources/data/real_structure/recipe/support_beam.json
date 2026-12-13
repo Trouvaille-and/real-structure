@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:oak_slab"
+    }
+  },
+  "result": {
+    "id": "real_structure:support_beam",
+    "count": 1
+  }
+}

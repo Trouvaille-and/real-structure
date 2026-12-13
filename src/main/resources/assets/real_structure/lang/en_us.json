@@ -1,0 +1,8 @@
+{
+  "block.real_structure.wood_support": "Wooden Support",
+  "block.real_structure.stone_support": "Stone Support",
+  "block.real_structure.iron_support": "Iron Support",
+  "block.real_structure.support_beam": "Support Beam",
+  "item.real_structure.inspection_hammer": "Inspection Hammer",
+  "real_structure.inspect": "Load %1$s t / capacity %2$s t · Safety factor %3$s · Crack stage %4$s"
+}

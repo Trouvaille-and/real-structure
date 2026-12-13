@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "real_structure:stone_support",
+    "real_structure:iron_support"
+  ]
+}
