@@ -5,6 +5,7 @@ license="All Rights Reserved"
 modId="real_structure"
 version="0.1.0"
 displayName="REAL · 结构与力学"
+logoFile="real-icon.png"
 description="方块承重、裂纹、坍塌与矿道支护"
 [[dependencies.real_structure]]
 modId="neoforge"

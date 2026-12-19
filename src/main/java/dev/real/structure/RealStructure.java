@@ -24,6 +24,9 @@ import java.util.Locale;
 
 @Mod("real_structure")
 public final class RealStructure {
+    private static volatile boolean managed;
+    public static void setManaged(boolean enabled) { managed = enabled; }
+    public static void tickManaged(ServerLevel level) { StructuralSimulation.tick(level); }
     public enum Profile { REAL, BALANCED, LENIENT }
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems("real_structure");
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks("real_structure");
@@ -59,7 +62,7 @@ public final class RealStructure {
                 event.getAffectedBlocks().forEach(pos->StructuralSimulation.changed(level,pos,true));
         });
         NeoForge.EVENT_BUS.addListener((LevelTickEvent.Post event)->{
-            if(event.getLevel() instanceof ServerLevel level) StructuralSimulation.tick(level);
+            if(!managed && event.getLevel() instanceof ServerLevel level) tickManaged(level);
         });
     }
 
